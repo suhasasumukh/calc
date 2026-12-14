@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #111827;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    padding: 32px 16px;
+}
+
+.promo-card {
+    width: 100%;
+    max-width: 440px;
+    background-color: #214fc1;
+    border-radius: 24px;
+    padding: 32px 26px 28px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* CASIO Logo */
+
+.brand {
+    font-size: 50px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+/* Programme Heading */
+
+.offer-title {
+    color: #ffdf00;
+    border: 1px dashed #d9b934;
+    border-radius: 18px;
+    padding: 13px 8px;
+    font-size: 28px;
+    line-height: 1.15;
+}
+
+/* Description */
+
+.description {
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-top: 15px;
+    margin-bottom: 22px;
+}
+
+/* Calculator Image */
+
+.calculator {
+    display: block;
+    width: 46%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.tagline {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+/* Cashback Section */
+
+.cashback {
+    background-color: white;
+    color: #111827;
+    border-radius: 18px;
+    padding: 16px 15px 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.scan-title {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+/* QR Code */
+
+.qr-code {
+    display: block;
+    width: 150px;
+    height: 150px;
+    max-width: 100%;
+    margin: 0 auto;
+    image-rendering: pixelated;
+}
+
+.worth {
+    font-size: 14px;
+    color: #46546f;
+    margin-top: 8px;
+}
+
+.amount {
+    color: #214fc1;
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.05;
+}
+
+.serial {
+    font-family: monospace;
+    font-size: 9px;
+    text-align: left;
+    color: #46546f;
+    margin-top: 12px;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 18px;
+    font-size: 10px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.demo-note {
+    margin-top: 6px;
+    opacity: 0.85;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 16px 12px;
+    }
+
+    .promo-card {
+        padding: 26px 22px 24px;
+    }
+
+    .brand {
+        font-size: 44px;
+    }
+
+    .offer-title {
+        font-size: 24px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .tagline {
+        font-size: 14px;
+    }
+
+}
